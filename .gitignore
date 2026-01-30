@@ -1,0 +1,25 @@
+# Python - pliki tymczasowe i kompilowane
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Środowiska wirtualne
+.venv/
+venv/
+env/
+ENV/
+
+# Zmienne środowiskowe i sekrety (BEZPIECZEŃSTWO)
+.env
+.env.local
+
+# IDE - ustawienia edytora
+.vscode/
+.idea/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Logi błędów
+*.log

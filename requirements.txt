@@ -1,0 +1,8 @@
+chainlit
+openai
+pandas
+openpyxl
+azure-storage-blob
+azure-identity
+python-dotenv
+requests
